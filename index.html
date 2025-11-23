@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body class="theme-dark">
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">
+        <!-- TODO: Put your real logo here -->
+        <!-- Place your logo at: /images/editkaro-logo.png -->
+        <img
+          src="images/editkaro-logo.png"
+          alt="Editkaro.in Logo"
+          class="logo-img"
+        />
+        <span class="logo-text">Editkaro<span>.in</span></span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#portfolio">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Social Media Marketing & Video Editing Studio</h1>
+        <p>
+          Editkaro.in crafts high-converting short-form content, long-form stories,
+          gaming edits, football reels, eCommerce ads, and more – tailored for
+          modern brands and creators.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn primary">View Portfolio</a>
+          <a href="#contact" class="btn ghost">Book a Project</a>
+        </div>
+        <div class="hero-meta">
+          <span>✅ Short & Long Form</span>
+          <span>✅ Ads that convert</span>
+          <span>✅ Platform-ready exports</span>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <div class="hero-card">
+          <p class="hero-label">Featured Edit</p>
+          <div class="hero-thumbnail shimmer">
+            <span class="play-icon">▶</span>
+          </div>
+          <p class="hero-caption">
+            “High-energy reel edit that boosted engagement by 3x.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <h2>Portfolio</h2>
+        <p>Explore the categories of work Editkaro.in specializes in.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="short">Short-form</button>
+        <button class="filter-btn" data-filter="long">Long-form</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+        <button class="filter-btn" data-filter="ecom">eCommerce Ads</button>
+        <button class="filter-btn" data-filter="docu">Documentary Style</button>
+        <button class="filter-btn" data-filter="color">Color Grading</button>
+        <button class="filter-btn" data-filter="anime">Anime</button>
+        <button class="filter-btn" data-filter="ads">Ads</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid">
+        <!-- Short-form videos -->
+        <article class="portfolio-card" data-category="short">
+          <div class="thumb">
+            <div class="badge">Short-form</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/5O0YDHiosD0"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Instagram Reels Montage</h3>
+            <p>Fast-paced reel edits optimized for IG & YT Shorts.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="short">
+          <div class="thumb">
+            <div class="badge">Short-form</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Product Teaser Reel</h3>
+            <p>Snappy edit with text animations for quick brand recall.</p>
+          </div>
+        </article>
+
+        <!-- Long-form videos -->
+        <article class="portfolio-card" data-category="long">
+          <div class="thumb">
+            <div class="badge">Long-form</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/ScMzIvxBSi4"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>YouTube Vlog Edit</h3>
+            <p>Smooth pacing, B-roll, and sound design for storytelling.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card" data-category="long">
+          <div class="thumb">
+            <div class="badge">Long-form</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/ysz5v6QX_8c"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Talking Head Podcast</h3>
+            <p>Clean cuts, color consistency, and engaging lower-thirds.</p>
+          </div>
+        </article>
+
+        <!-- Gaming videos -->
+        <article class="portfolio-card" data-category="gaming">
+          <div class="thumb">
+            <div class="badge">Gaming</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/TcMBFSGVi1c"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Esports Highlight Reel</h3>
+            <p>Kill montages with synced beats and smooth transitions.</p>
+          </div>
+        </article>
+
+        <!-- Football edits -->
+        <article class="portfolio-card" data-category="football">
+          <div class="thumb">
+            <div class="badge">Football</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/aqz-KE-bpKQ"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Matchday Hype Edit</h3>
+            <p>Dynamic football edit with speed ramps and crowd SFX.</p>
+          </div>
+        </article>
+
+        <!-- eCommerce ads -->
+        <article class="portfolio-card" data-category="ecom">
+          <div class="thumb">
+            <div class="badge">eCommerce Ad</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/9bZkp7q19f0"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>UGC Style Product Ad</h3>
+            <p>Short-form ad focused on conversions and clean CTAs.</p>
+          </div>
+        </article>
+
+        <!-- Documentary style -->
+        <article class="portfolio-card" data-category="docu">
+          <div class="thumb">
+            <div class="badge">Documentary</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/5qap5aO4i9A"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Founder Story Edit</h3>
+            <p>Soft transitions, narrative pacing, and atmospheric music.</p>
+          </div>
+        </article>
+
+        <!-- Color grading -->
+        <article class="portfolio-card" data-category="color">
+          <div class="thumb">
+            <div class="badge">Color Grading</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/2Vv-BfVoq4g"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Cinematic Look Grade</h3>
+            <p>Before-after color grading for cinematic outdoor shots.</p>
+          </div>
+        </article>
+
+        <!-- Anime videos -->
+        <article class="portfolio-card" data-category="anime">
+          <div class="thumb">
+            <div class="badge">Anime</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/4NRXx6U8ABQ"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>AMV Edit</h3>
+            <p>Beat-synced cuts, flashes, and overlays for anime music videos.</p>
+          </div>
+        </article>
+
+        <!-- Ads / general -->
+        <article class="portfolio-card" data-category="ads">
+          <div class="thumb">
+            <div class="badge">Ad</div>
+            <div class="thumb-overlay">
+              <button
+                class="play-btn"
+                data-video="https://www.youtube.com/embed/3JZ_D3ELwOQ"
+              >
+                ▶
+              </button>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Brand Launch Campaign</h3>
+            <p>30s ad spot with motion graphics and logo animation.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>About Editkaro.in</h2>
+        <p>
+          Editkaro.in is a social media marketing and video editing agency focused
+          on performance-driven content for creators, startups, and brands.
+        </p>
+        <p>
+          From highly shareable reels to polished long-form videos and ad creatives
+          that convert, every frame is crafted to match your brand’s tone and
+          platform requirements.
+        </p>
+        <ul class="about-list">
+          <li>Platform-specific exports (Reels, Shorts, TikTok, YT, etc.)</li>
+          <li>Custom color grading & sound design</li>
+          <li>Script-to-screen support on request</li>
+        </ul>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Videos Edited</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Brands & Creators</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">5M+</span>
+          <span class="stat-label">Combined Views</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container contact-content">
+      <div class="contact-text">
+        <h2>Start a Project</h2>
+        <p>
+          Share your requirements and we’ll get back with concepts, timelines,
+          and pricing.
+        </p>
+        <p class="contact-note">
+          Prefer email? Mail at <strong>hello@editkaro.in</strong>
+        </p>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/your-endpoint" method="POST">
+        <!-- Replace the action URL with your own backend or Formspree endpoint -->
+        <div class="form-group">
+          <label for="name">Name*</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email*</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="projectType">Project Type</label>
+          <select id="projectType" name="projectType">
+            <option value="">Select</option>
+            <option value="short">Short-form / Reels</option>
+            <option value="long">Long-form / YouTube</option>
+            <option value="gaming">Gaming</option>
+            <option value="football">Football / Sports</option>
+            <option value="ecom">eCommerce Ads</option>
+            <option value="docu">Documentary Style</option>
+            <option value="color">Color Grading</option>
+            <option value="anime">Anime / AMV</option>
+            <option value="other">Others</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Project Details*</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary full">Send Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Editkaro.in · Portfolio concept</p>
+      <p class="footer-meta">
+        Designed & built as a mini-project using HTML, CSS & JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal" aria-hidden="true">
+    <div class="video-backdrop" data-close-modal></div>
+    <div class="video-dialog">
+      <button class="modal-close" aria-label="Close video" data-close-modal>
+        ×
+      </button>
+      <div class="video-wrapper">
+        <iframe
+          id="videoFrame"
+          src=""
+          title="Portfolio Video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
